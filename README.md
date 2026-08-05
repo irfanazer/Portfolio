@@ -68,7 +68,7 @@ I'm a Flutter Developer passionate about creating clean, responsive, and user-fr
 
 # ReadyFix
 
-A complete Flutter-based home service booking application
+A complete Flutter-based home service booking application.
 
 ### Features
 

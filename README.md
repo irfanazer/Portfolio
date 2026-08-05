@@ -68,7 +68,8 @@ I'm a Flutter Developer passionate about creating clean, responsive, and user-fr
 
 # ReadyFix
 
-A complete Flutter-based home service booking application.
+ReadyFix is a Flutter-based home services booking app where users can browse, book, and manage services like plumbing, electrical, appliance repair, and salon. It uses Firebase Authentication, Cloud Firestore, FCM, and Cloudinary, with an admin panel for managing services, bookings, and customer data.
+
 
 ### Features
 

@@ -101,7 +101,7 @@ ReadyFix is a Flutter-based home services booking app where users can browse, bo
 
 | Splash | Login |
 |--------|--------|
-| ![](images/splash.jpeg) | ![](images/login.jpeg) |
+| ![](readyfix/splash.jpeg) | ![](images/login.jpeg) |
 
 | Home | Services |
 |--------|--------|

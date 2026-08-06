@@ -168,7 +168,7 @@ Flutter • Dart • Firebase • Firestore • REST API • Provider
 
 | Booking History | Profile |
 |:---:|:---:|
-| ![](images/tablo/history.jpeg) | ![](images/tablo/profile.jpeg) |
+| ![](history.jpeg) | ![](images/tablo/profile.jpeg) |
 
 ---
 

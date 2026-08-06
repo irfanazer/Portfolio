@@ -99,24 +99,43 @@ ReadyFix is a Flutter-based home services booking app where users can browse, bo
 
 ## 📱 Application Preview
 
-| Splash | Login |
-|--------|--------|
-| ![](images/splash.jpeg) | ![](images/login.jpeg) |
+<table>
+  <tr>
+    <th>Splash</th>
+    <th>Login</th>
+  </tr>
+  <tr>
+    <td><img src="readyfix/splash.jpeg" width="250"></td>
+    <td><img src="readyfix/login.jpeg" width="250"></td>
+  </tr>
 
-| Home | Services |
-|--------|--------|
-| ![](images/home.jpeg) | ![](images/service-details.jpeg) |
+  <tr>
+    <th>Home</th>
+    <th>Services</th>
+  </tr>
+  <tr>
+    <td><img src="readyfix/home.jpeg" width="250"></td>
+    <td><img src="readyfix/services.jpeg" width="250"></td>
+  </tr>
 
-| Cart | Payment |
-|--------|--------|
-| ![](images/cart.jpeg) | ![](images/payment.jpeg) |
+  <tr>
+    <th>Cart</th>
+    <th>Payment</th>
+  </tr>
+  <tr>
+    <td><img src="readyfix/cart.jpeg" width="250"></td>
+    <td><img src="readyfix/payment.jpeg" width="250"></td>
+  </tr>
 
-| Booking | Profile |
-|--------|--------|
-| ![](images/booking.jpeg) | ![](images/profile.jpeg) |
-
----
-
+  <tr>
+    <th>Booking</th>
+    <th>Profile</th>
+  </tr>
+  <tr>
+    <td><img src="readyfix/booking.jpeg" width="250"></td>
+    <td><img src="readyfix/profile.jpeg" width="250"></td>
+  </tr>
+</table>
 
 ---
 

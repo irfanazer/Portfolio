@@ -144,6 +144,7 @@ ReadyFix is a Flutter-based home services booking app where users can browse, bo
 # Tablo
 
 A modern Flutter-based restaurant table reservation application with a clean UI and real-time booking experience.
+Tablo is a Flutter-based restaurent table booking app where users can browse, book, and manage services like resevations. It uses Firebase Authentication, Cloud Firestore, FCM, and Cloudinary, with an admin panel for managing services, bookings, and customer data.
 
 ### ✨ Features
 
@@ -179,15 +180,15 @@ Flutter • Dart • Firebase • Firestore • REST API • Provider
 
 | Splash | Login |
 |:---:|:---:|
-| ![](images/tablo/splash.jpeg) | ![](images/tablo/login.jpeg) |
+| ![](tablo/splash.jpeg) | ![](tablo/login.jpeg) |
 
 | Home | Notifications |
 |:---:|:---:|
-| ![](images/tablo/home.jpeg) | ![](images/tablo/notifications.jpeg) |
+| ![](tablo/home.jpeg) | ![](tablo/notifications.jpeg) |
 
 | Booking History | Profile |
 |:---:|:---:|
-| ![](history.jpeg) | ![](images/tablo/profile.jpeg) |
+| ![](tablo/history.jpeg) | ![](tablo/profile.jpeg) |
 
 ---
 

@@ -213,16 +213,6 @@ Flutter • Dart • Firebase • Firestore • REST API • Provider
 
 ---
 
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=irfanazer&theme=onedark"/>
-
-</p>
-
----
-
 # 📈 Contribution Graph
 
 <p align="center">
